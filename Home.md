@@ -1,4 +1,4 @@
-Welcome to Stevens Wiki. I'm Game Developer C#.
+Welcome to Stevens Wiki. I'm Game Developer C# Junior.
 
 ## Dungeon Break Out.
 
