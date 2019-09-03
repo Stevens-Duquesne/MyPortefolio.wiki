@@ -1,4 +1,4 @@
-Welcome to Agymus Wiki. We are two Game Developer. Composed of a C # developer and a 3D blender artist.
+Welcome to Stevens Wiki. I'm Game Developer C#.
 
 ## Dungeon Break Out.
 
@@ -9,3 +9,4 @@ This project lasted a week. It was without artist and with the participation of 
 
 Link : https://archimusw.itch.io/dungeon-break-out
 
+## Dungeon Break Out.
