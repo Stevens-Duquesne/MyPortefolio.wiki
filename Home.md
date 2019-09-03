@@ -11,6 +11,10 @@ Link : https://archimusw.itch.io/dungeon-break-out
 
 ## Angry Hunter.
 
+> First experiment on Unity in 3D. The concept was to create an archer who would aim to destroy birds in flight. We were four developers for this experiment.
 
 
 ## Black And White VR
+
+> First experiment on virtual reality (VR). We were five developers and there were two artists. I took care of doing a day / night system with a clock.
+
