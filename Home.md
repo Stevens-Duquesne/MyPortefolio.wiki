@@ -13,6 +13,11 @@ Link : https://archimusw.itch.io/dungeon-break-out
 
 > First experiment on Unity in 3D. The concept was to create an archer who would aim to destroy birds in flight. We were four developers for this experiment.
 
+## Gobslingshot
+
+> This game made on Unity entirely in 3D with sounds and sound effects. We were two developers and two artists for the creation of the assets. It's a multiplayer game that plays on the keyboard.
+
+Link : [https://agymus.itch.io/gobslingshot](https://agymus.itch.io/gobslingshot)
 
 ## Black And White VR
 
