@@ -17,6 +17,8 @@ Link : https://archimusw.itch.io/dungeon-break-out
 
 > This game made on Unity entirely in 3D with sounds and sound effects. We were two developers and two artists for the creation of the assets. It's a multiplayer game that plays on the keyboard.
 
+![](https://img.itch.zone/aW1hZ2UvNDY2MzIxLzIzNzg4NDMucG5n/original/yDlbVS.png)
+
 Link : [https://agymus.itch.io/gobslingshot](https://agymus.itch.io/gobslingshot)
 
 ## Black And White VR
